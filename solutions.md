@@ -7,7 +7,7 @@ then I ask AI and suggest me use Timer instead  becuase can cencel when has new 
 
 Rejected: Future.delayed cannot be cancelled when a new keystroke arrives, so old searches still ran. That's why I switched to a cancellable Timer.
 
-Edge case: debounce only cancels a pending timer, not a request already sent. If I pause on "su" and then finish "sushi test", the slower "su" response could overwrite the newer results, so I ignore any response that isn't from the latest query.
+Edge case: debounce only cancels a pending timer, not a request already sent. If I pause on "su" and then finish "sushi test", the slower "su" response could overwrite the newer results,
 ```
 
 ### RES-102 · Crash after leaving My orders
